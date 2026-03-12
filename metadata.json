@@ -1,0 +1,7 @@
+{
+  "name": "Aura: Virtual Digital Human",
+  "description": "A real-time conversational virtual digital human powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
